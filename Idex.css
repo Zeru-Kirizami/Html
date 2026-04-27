@@ -1,0 +1,24 @@
+
+video {
+    display: none;
+    opacity: 0;
+}
+
+p {
+    color: blue;
+    width: 300px;
+}
+
+P::first-line {
+    color: red;
+}
+
+a::before {
+    content: "➔";
+    color: green;
+    padding-right: 1px;
+}
+
+a:visited {
+    color: orange;
+}
